@@ -16,6 +16,7 @@ build_search_index = true
 
 [extra]
 site_name = "TouhouFest"
+tokaido_backend = "https://registration.touhoufest.org"
 event_start = "2027-06-19"
 event_end = "2027-06-20"
 default_og_image = "banner.png"

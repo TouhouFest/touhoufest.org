@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block header %}
+  <script src="//unpkg.com/alpinejs" defer></script>
 {% endblock header %}
 {% block content %}
   {%- set cdata = load_data(path="data/contact.yml") -%}
@@ -18,14 +19,48 @@
           </div>
         </div>
       </section>
-      <div class="contact-form-container">
-        <div id="contact-submitted"
-             class="contact-status-banner is-success"
-             role="status">{{ cdata.submitted_banner }}</div>
-        <div id="contact-error"
-             class="contact-status-banner is-error"
-             role="alert">{{ cdata.error_banner }}</div>
-        <form class="contact-form" action="{{ cdata.form_action }}" method="post">
+      <div class="contact-form-container"
+           x-data="{
+          loading: false,
+          error: null,
+          async submit() {
+            if (this.loading) {
+              return;
+            }
+
+            this.loading = true;
+            this.error = null;
+
+            const formData = new FormData(this.$refs.form);
+            const payload = Object.fromEntries(formData.entries());
+
+            try {
+              const endpoint = {{ config.extra.tokaido_backend | json_encode() }} + '/contact/contact'
+              const res = await fetch(endpoint, {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json',
+                },
+                body: JSON.stringify(payload)
+              });
+              const data = await res.json();
+              if (data.ok) {
+                this.error = '';
+              } else {
+                this.error = data.error || {{ cdata.error_banner | json_encode() }};
+              }
+            } catch (err) {
+              this.error = 'Error: ' + err
+            } finally {
+              this.loading = false;
+            }
+          }
+      }">
+        <form x-ref="form"
+              class="contact-form"
+              method="post"
+              @submit.prevent="submit">
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden />
           {%- for field in cdata.fields %}
             <div class="tf-form-field">
@@ -74,10 +109,22 @@
           </div>
           <input type="checkbox" name="privacy" id="contact-privacy" checked hidden />
           <button type="submit" class="tf-btn tf-btn-danger tf-btn-contact-submit">
-            <span class="tf-btn-label">{{ cdata.submit_text }}</span>
+            <span class="tf-btn-label"
+                  x-text='loading ? "Sending..." : {{ cdata.submit_text | json_encode() }}'>{{ cdata.submit_text }}</span>
             <span class="tf-btn-carrot" aria-hidden="true"></span>
           </button>
         </form>
+        <div id="contact-submitted"
+             class="contact-status-banner is-success"
+             x-show="error === ''"
+             x-cloak
+             role="status">{{ cdata.submitted_banner }}</div>
+        <div id="contact-error"
+             class="contact-status-banner is-error"
+             x-show="error !== '' && error !== null"
+             x-text="error || '{{ cdata.error_banner | json_encode() }}'"
+             x-cloak
+             role="alert">{{ cdata.error_banner }}</div>
       </div>
       <div class="contact-bottom-cards">
         {%- for card in cdata.callouts %}
