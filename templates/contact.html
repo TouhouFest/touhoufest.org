@@ -20,7 +20,7 @@
         </div>
       </section>
       <div class="contact-form-container"
-        x-data="{
+           x-data="{
           loading: false,
           error: null,
           async submit() {
@@ -47,13 +47,16 @@
                 this.error = data.error || {{ cdata.error_banner | json_encode() }};
               }
             } catch (err) {
-              this.error = 'Error: ' + err 
+              this.error = 'Error: ' + err
             } finally {
               this.loading = false;
             }
           }
       }">
-        <form x-ref="form" class="contact-form" method="post" @submit.prevent="submit">
+        <form x-ref="form"
+              class="contact-form"
+              method="post"
+              @submit.prevent="submit">
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden />
           {%- for field in cdata.fields %}
             <div class="tf-form-field">
@@ -103,8 +106,7 @@
           <input type="checkbox" name="privacy" id="contact-privacy" checked hidden />
           <button type="submit" class="tf-btn tf-btn-danger tf-btn-contact-submit">
             <span class="tf-btn-label"
-                  x-text='loading ? "Sending..." : {{ cdata.submit_text | json_encode() }}'
-            >{{ cdata.submit_text }}</span>
+                  x-text='loading ? "Sending..." : {{ cdata.submit_text | json_encode() }}'>{{ cdata.submit_text }}</span>
             <span class="tf-btn-carrot" aria-hidden="true"></span>
           </button>
         </form>
