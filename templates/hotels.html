@@ -87,11 +87,8 @@
         {%- endif %}
       </div>
     {%- endif %}
-    {%- if hotel_data.newsletter_cta or hotel_data.discord_cta %}
+    {%- if hotel_data.discord_cta %}
       <div class="hotels-early-group has-spacing-card">
-        {%- if hotel_data.newsletter_cta %}
-          {{ <newsletter extra_class="hotels-newsletter" title={hotel_data.newsletter_cta.title} subtext={hotel_data.newsletter_cta.subtext} placeholder={hotel_data.newsletter_cta.placeholder} button_text={hotel_data.newsletter_cta.button_text} /> }}
-        {%- endif %}
         {%- if hotel_data.discord_cta %}
           <div class="tf-mod-callout tf-mod-callout--horiz is-discord hotels-discord">
             <div class="tf-mod-callout-icon">

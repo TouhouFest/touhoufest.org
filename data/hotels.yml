@@ -28,12 +28,6 @@ teasers:
     button_text: "Join Discord"
     url: "https://discord.gg/touhoufest"
 
-newsletter_cta:
-  title: "The Tengu Newsletter"
-  subtext: "Sign up with your email address to receive news and updates."
-  placeholder: "Email here"
-  button_text: "Subscribe"
-
 discord_cta:
   title: "Join the community on Discord"
   subtext: "Join our community on the TouhouFest Official Discord server!"

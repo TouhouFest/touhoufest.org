@@ -25,13 +25,6 @@ discord_cta:
   description: "Join our community on the TouhouFest Official Discord server!"
   button_label: "Join Discord"
   button_url: "https://discord.gg/touhoufest"
-newsletter_cta:
-  icon_alt: "The Tengu Newsletter"
-  title: "The Tengu Newsletter"
-  description: "Sign up with your email address to receive news and updates."
-  input_placeholder: "Email here"
-  input_aria_label: "Email address"
-  button_label: "Subscribe"
 sr_heading: "Official Schedule"
 days:
   - id: "day-1"
