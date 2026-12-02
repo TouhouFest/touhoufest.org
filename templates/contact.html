@@ -24,6 +24,10 @@
           loading: false,
           error: null,
           async submit() {
+            if (this.loading) {
+              return;
+            }
+
             this.loading = true;
             this.error = null;
 
