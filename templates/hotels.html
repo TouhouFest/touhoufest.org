@@ -87,33 +87,5 @@
         {%- endif %}
       </div>
     {%- endif %}
-    {%- if hotel_data.newsletter_cta or hotel_data.discord_cta %}
-      <div class="hotels-early-group has-spacing-card">
-        {%- if hotel_data.newsletter_cta %}
-          {{ <newsletter extra_class="hotels-newsletter" title={hotel_data.newsletter_cta.title} subtext={hotel_data.newsletter_cta.subtext} placeholder={hotel_data.newsletter_cta.placeholder} button_text={hotel_data.newsletter_cta.button_text} /> }}
-        {%- endif %}
-        {%- if hotel_data.discord_cta %}
-          <div class="tf-mod-callout tf-mod-callout--horiz is-discord hotels-discord">
-            <div class="tf-mod-callout-icon">
-              <img src="{{ <img_url path="img/discord_card_icon.svg" /> }}"
-                   alt="Discord" />
-            </div>
-            <div class="tf-mod-callout-copy">
-              <div class="discord-copy">
-                <h2 class="tf-mod-callout-title">{{ hotel_data.discord_cta.title }}</h2>
-                <p class="tf-mod-callout-desc">{{ hotel_data.discord_cta.subtext }}</p>
-              </div>
-              <a href="{{ hotel_data.discord_cta.url }}"
-                 target="_blank"
-                 rel="noopener noreferrer"
-                 class="tf-mod-callout-btn">
-                <span>{{ hotel_data.discord_cta.button_text }}</span>
-                <span class="tf-icon tf-icon-chevron-right ml-1"></span>
-              </a>
-            </div>
-          </div>
-        {%- endif %}
-      </div>
-    {%- endif %}
   </div>
 {% endblock content %}
