@@ -27,9 +27,3 @@ teasers:
     subtitle: "Join our community on the TouhouFest Official Discord server!"
     button_text: "Join Discord"
     url: "https://discord.gg/touhoufest"
-
-discord_cta:
-  title: "Join the community on Discord"
-  subtext: "Join our community on the TouhouFest Official Discord server!"
-  url: "https://discord.gg/touhoufest"
-  button_text: "Join Discord"
