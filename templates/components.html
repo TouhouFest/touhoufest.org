@@ -35,35 +35,6 @@
   {%- endif -%}
   {{ pmax.url | replace(from=" ", to="%20") | safe }} {{ pmax.width }}w
 {%- endcomponent img_srcset %}
-{% component newsletter(extra_class="", title="The Tengu Newsletter", subtext="Sign up with your email address to receive news and updates.", placeholder="Email here", button_text="Subscribe", icon="img/shared/icon_email.svg") %}
-  <div class="tf-mod-callout tf-mod-callout--horiz is-newsletter newsletter-callout-card{% if extra_class %} {{ extra_class }}{% else %} my-6{% endif %}">
-    <div class="tf-mod-callout-icon tf-newsletter-envelope newsletter-icon-wrap">
-      <img src="{{ <img_url path={icon} /> }}"
-           alt="Newsletter"
-           loading="lazy"
-           decoding="async" />
-    </div>
-    <div class="newsletter-content">
-      <div class="tf-mod-callout-copy newsletter-copy">
-        <h2 class="tf-mod-callout-title newsletter-title">{{ title }}</h2>
-        <p class="tf-mod-callout-desc newsletter-subtext">{{ subtext }}</p>
-      </div>
-      <form class="tf-newsletter-form newsletter-form"
-            action="#"
-            method="post"
-            onsubmit="return false;">
-        <input type="email"
-               class="tf-newsletter-input newsletter-input"
-               placeholder="{{ placeholder }}"
-               required />
-        <button type="submit" class="tf-btn tf-btn-danger tf-newsletter-btn">
-          <span>{{ button_text }}</span>
-          <span class="tf-icon tf-icon-chevron-right ml-1"></span>
-        </button>
-      </form>
-    </div>
-  </div>
-{% endcomponent newsletter %}
 {% component page_header(title, subtitle="", image="", description="", extra_class="", hide_bottom_wave=false) %}
   <div class="page-hero-banner{% if extra_class %} {{ extra_class }}{% endif %}">
     {% if not hide_bottom_wave %}

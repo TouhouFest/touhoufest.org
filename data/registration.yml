@@ -147,9 +147,3 @@ discord:
   subtitle: "Join our community on the TouhouFest Official Discord server!"
   button_text: "Join Discord"
   url: "https://discord.gg/touhoufest"
-
-newsletter:
-  title: "The Tengu Newsletter"
-  subtitle: "Sign up with your email address to receive news and updates."
-  button_text: "Subscribe"
-  placeholder: "Email here"
