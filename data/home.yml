@@ -88,6 +88,3 @@ discord:
   body: "Join our community on the TouhouFest Official Discord server!"
   button_text: "Join Discord"
   button_url: "https://discord.gg/touhoufest"
-
-twitter:
-  title: "Twitter Embed"
