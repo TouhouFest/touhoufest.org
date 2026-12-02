@@ -3,7 +3,7 @@ name: Build and deploy Staging (staging.touhoufest.org)
 on:
   push:
     branches:
-      - main
+      - staging
   workflow_dispatch:
   schedule:
     - cron: "0 */6 * * *"
