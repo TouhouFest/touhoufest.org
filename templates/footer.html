@@ -4,22 +4,24 @@
 <footer class="tf-footer">
   <div class="tf-footer-inner">
     <div class="tf-footer-top">
-      <div class="tf-footer-search">
-        <label class="tf-footer-search-label" for="tf-site-search">Search the site</label>
-        <div class="tf-footer-search-row">
-          <img class="tf-footer-search-icon"
-               src="data:image/svg+xml,{{ load_data(path='templates/img/shared/icon_footer_search.svg') | urlencode }}"
-               alt=""
-               aria-hidden="true"
-               loading="lazy"
-               decoding="async">
-          <input id="tf-site-search"
-                 class="footer-search-input"
-                 type="search"
-                 placeholder="Search"
-                 aria-label="Search">
+      {% if config.build_search_index %}
+        <div class="tf-footer-search">
+          <label class="tf-footer-search-label" for="tf-site-search">Search the site</label>
+          <div class="tf-footer-search-row">
+            <img class="tf-footer-search-icon"
+                 src="data:image/svg+xml,{{ load_data(path='templates/img/shared/icon_footer_search.svg') | urlencode }}"
+                 alt=""
+                 aria-hidden="true"
+                 loading="lazy"
+                 decoding="async">
+            <input id="tf-site-search"
+                   class="footer-search-input"
+                   type="search"
+                   placeholder="Search"
+                   aria-label="Search">
+          </div>
         </div>
-      </div>
+      {% endif %}
       <div class="tf-footer-mode">
         <span class="tf-mode-label is-light-label">Light Mode</span>
         <label class="tf-theme-switch" title="Toggle theme">

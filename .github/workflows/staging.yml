@@ -3,7 +3,7 @@ name: Build and deploy Staging (staging.touhoufest.org)
 on:
   push:
     branches:
-      - main
+      - staging
   workflow_dispatch:
   schedule:
     - cron: "0 */6 * * *"
@@ -18,7 +18,7 @@ jobs:
           submodules: recursive
 
       - name: Install Zola
-        uses: taiki-e/install-action@v2.90.3
+        uses: taiki-e/install-action@v2.90.11
         with:
           tool: zola@0.23.6
 
