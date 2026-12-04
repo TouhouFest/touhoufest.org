@@ -98,10 +98,10 @@ applications:
     section_id: "content"
     items:
       - title: "Panel"
-        status: "Open"
+        status: "Closed"
         description: "Apply to host a panel at TouhouFest here."
-        url: "https://docs.google.com/forms/d/e/1FAIpQLSebx7MNfhUGtlANUYFcOuvH8EytRjYFgIhsAWee8A4Qo5caOA/viewform?usp=send_form"
-        button_text: "Apply"
+        url: "#"
+        button_text: ""
       - title: "Performer"
         status: "Closed"
         description: "Apply to perform at TouhouFest here."
