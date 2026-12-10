@@ -9,19 +9,23 @@ jumplinks_label = "Jump directly to:"
 
 [[extra.jumplinks]]
 title = "Rules"
-url = "#exhibitor-info"
+url = "#rules"
 
 [[extra.jumplinks]]
 title = "Doujin Ethos"
-url = "#vendor-booths"
+url = "#doujin-ethos"
 
 [[extra.jumplinks]]
 title = "How to Apply"
-url = "#artist-alley-tables"
+url = "#how-to-apply"
 
 [[extra.jumplinks]]
 title = "Resources"
-url = "#artist-alley-tables"
+url = "#resources"
+
+[[extra.jumplinks]]
+title = "General FAQs"
+url = "#general-faqs"
 
 [[extra.callouts]]
 title = "Event Guidelines"
