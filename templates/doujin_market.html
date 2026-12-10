@@ -9,6 +9,7 @@
   </section>
 {% endblock header %}
 {% block content %}
+  {%- set faq_data = load_data(path="data/doujin_faq.yml") -%}
   {%- set reg_data = load_data(path="data/registration.yml") -%}
   <div class="tf-page-canvas">
     <div class="tf-content-col exhibitors-info-content">
@@ -26,7 +27,38 @@
           {% endfor %}
         </ul>
       </div>
-      <div class="tf-prose">{{ page.content | safe }}</div>
+      <div class="tf-prose">
+         {{ page.content | safe }}
+        <h2>General FAQ</h2>
+        <div class="tf-faq-container">
+          {%- for qa in faq_data.items -%}
+            <details class="tf-accordion">
+              <summary class="tf-faq-summary">
+                <div class="tf-faq-summary-row tf-accordion-header">
+                  <span class="tf-faq-q-prefix">Q:</span>
+                  {%- if qa.q_mobile -%}
+                    <span class="tf-faq-q-text tf-faq-q-desktop">{{ qa.q }}</span>
+                    <span class="tf-faq-q-text tf-faq-q-mobile">{{ qa.q_mobile }}</span>
+                  {%- else -%}
+                    <span class="tf-faq-q-text">{{ qa.q }}</span>
+                  {%- endif -%}
+                  <span class="tf-faq-toggle-icon tf-accordion-toggle--plus"
+                        aria-hidden="true"></span>
+                </div>
+                <div class="tf-faq-divider"></div>
+              </summary>
+              <div class="tf-accordion-content">
+                  <div class="tf-faq-answer">
+                    {%- set paragraphs = qa.a | split(pat="\n\n") -%}
+                    {%- for p in paragraphs -%}
+                      <p class="tf-faq-p">{% if loop.first %}A: {% endif %}{{ p | markdown(inline=true) | replace(from=">here</a>", to=">here<span class=\"is-sr-only\"> on the event map</span></a>") | safe }}</p>
+                    {%- endfor -%}
+                  </div>
+              </div>
+            </details>
+          {%- endfor -%}
+        </div>
+      </div>
       <div class="exhibitors-info-bottom">
         {% for card in page.extra.callouts %}
           {%- if loop.index == 1 -%}
