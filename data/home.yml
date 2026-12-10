@@ -20,7 +20,8 @@ stickers:
     button_url: "schedule"
 
 featured_announcement:
-  title: "Featured Announcement Area"
+  enabled: false
+  title: "Featured Announcement"
   button_text: "Buy badge"
   button_url: "register"
   image: "img/home/announcement-bg.png"

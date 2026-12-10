@@ -106,35 +106,40 @@
           {%- endfor %}
         </div>
       </div>
-      <section class="home-banner-module home-announcement-section">
-        <img src="{{ <img_url path={home_data.featured_announcement.image} /> }}"
-             srcset="{{ <img_srcset path={home_data.featured_announcement.image} /> }}"
-             sizes="100vw"
-             alt=""
-             class="home-section-bg-img"
-             aria-hidden="true"
-             loading="lazy"
-             decoding="async" />
-        <div class="tf-mod-divider-top home-garland-banner" aria-hidden="true"></div>
-        <div class="divider-wave-bottom home-banner-divider-bottom home-announcement-divider"
-             aria-hidden="true"></div>
-        <div class="home-banner-inner">
-          <div class="home-banner-card-wrap">
-            <div class="home-banner-cream-card">
-              <h2 class="home-banner-card-title">{{ home_data.featured_announcement.title }}</h2>
-              <a href="{{ get_url(path=home_data.featured_announcement.button_url) }}"
-                 class="tf-btn tf-btn-danger home-cta-btn">
-                <span class="home-cta-label">{{ home_data.featured_announcement.button_text }}</span>
-                <span class="home-cta-chevron" aria-hidden="true"></span>
-              </a>
-            </div>
-            <div class="card-bookmark-ribbon" aria-hidden="true">
-              <span class="card-bookmark-body"><span class="card-bookmark-accent"></span></span>
-              <span class="card-bookmark-tail"><span class="card-bookmark-tail-rot"><span class="card-bookmark-tail-mask"></span></span></span>
+      {%- if home_data.featured_announcement.enabled -%}
+        <section class="home-banner-module home-announcement-section">
+          <img src="{{ <img_url path={home_data.featured_announcement.image} /> }}"
+               srcset="{{ <img_srcset path={home_data.featured_announcement.image} /> }}"
+               sizes="100vw"
+               alt=""
+               class="home-section-bg-img"
+               aria-hidden="true"
+               loading="lazy"
+               decoding="async" />
+          <div class="tf-mod-divider-top home-garland-banner" aria-hidden="true"></div>
+          <div class="divider-wave-bottom home-banner-divider-bottom home-announcement-divider"
+               aria-hidden="true"></div>
+          <div class="home-banner-inner">
+            <div class="home-banner-card-wrap">
+              <div class="home-banner-cream-card">
+                <h2 class="home-banner-card-title">{{ home_data.featured_announcement.title }}</h2>
+                <a href="{{ get_url(path=home_data.featured_announcement.button_url) }}"
+                   class="tf-btn tf-btn-danger home-cta-btn">
+                  <span class="home-cta-label">{{ home_data.featured_announcement.button_text }}</span>
+                  <span class="home-cta-chevron" aria-hidden="true"></span>
+                </a>
+              </div>
+              <div class="card-bookmark-ribbon" aria-hidden="true">
+                <span class="card-bookmark-body"><span class="card-bookmark-accent"></span></span>
+                <span class="card-bookmark-tail"><span class="card-bookmark-tail-rot"><span class="card-bookmark-tail-mask"></span></span></span>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      {%- else -%}
+        <section class="home-banner-module home-announcement-section">
+        </section>
+      {%- endif -%}
       <section class="home-guests-section">
         <h2 class="home-guests-heading">{{ home_data.guests.title }}</h2>
         <div class="guest-teasers-row">
