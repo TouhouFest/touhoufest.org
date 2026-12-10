@@ -93,6 +93,11 @@ applications:
         description: ""
         url: "https://registration.touhoufest.org/preregistration/dealer_registration"
         button_text: "Apply"
+      - title: "Doujin Market"
+        status: "Open"
+        description: ""
+        url: "doujin-market"
+        button_text: "Info"
   content:
     section_title: "Content Applications"
     section_id: "content"

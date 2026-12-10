@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block header %}
+  <section class="page-hero-banner guidelines-hero-banner exhibitors-info-hero">
+    <div class="guidelines-hero-container">
+      <div class="tf-hero-box guidelines-hero-box">
+        <h1 class="tf-hero-title guidelines-hero-title">{{ page.title }}</h1>
+      </div>
+    </div>
+  </section>
+{% endblock header %}
+{% block content %}
+  {%- set reg_data = load_data(path="data/registration.yml") -%}
+  <div class="tf-page-canvas">
+    <div class="tf-content-col exhibitors-info-content">
+      <div class="tf-jumplinks">
+        <h2 class="guidelines-jump-title">{{ page.extra.jumplinks_label }}</h2>
+        <ul class="guidelines-jump-list">
+          {% for item in page.extra.jumplinks %}
+            <li class="guidelines-jump-item">
+              <a href="{{ item.url }}" class="tf-jumplink">
+                <span class="guidelines-jump-icon tf-icon tf-icon-info"></span>
+                <span class="guidelines-jump-text">{{ item.title }}</span>
+                <span class="tf-icon tf-icon-chevron-right guidelines-jump-arrow"></span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="tf-prose">{{ page.content | safe }}</div>
+      <div class="exhibitors-info-bottom">
+        {% for card in page.extra.callouts %}
+          {%- if loop.index == 1 -%}
+            {{ <callout_card title={card.title} desc={card.description} btn_label={card.button_text} btn_path={card.button_url} theme="red" layout="horiz" icon={card.image} /> }}
+          {%- else -%}
+            {{ <callout_card title={card.title} desc={card.description} btn_label={card.button_text} btn_url={card.button_url} theme="discord" layout="horiz" icon={card.image} /> }}
+          {%- endif -%}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+{% endblock content %}
