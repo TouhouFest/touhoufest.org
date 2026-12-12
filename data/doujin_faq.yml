@@ -1,25 +1,17 @@
 items:
   - q: "What is doujin?"
-    a: "In Japanese culture, doujin (同人) refers to nearly any self-produced work of art, including manga, music, games, prints, statues, cosplay, ice sculptures, scrimshaw, or anything else. It’s roughly equivalent to the English term “indie.”"
+    a: "In Japanese culture, the word “doujin” is defined by groups of people with a shared common interest, and is more commonly associated with the idea of fandom based individuals working together as a group or independently to create self-produced works of art to sell to the public. These groups, whether independent or not, can also be defined as “circles.” It is within these circles that creators will produce art to be sold through a limited amount of unique goods, such as manga, music, games, figures, crafts, and more.
+
+      With doujin, creatives of all skill levels are encouraged to apply! We want you to share your passion for the Touhou Project series by contributing to the very culture that continues to see the fandom thrive in Japan and begin to take shape here in America. If you have an idea that you’ve been wishing to share and get produced into the world, this is your opportunity to do so!"
   - q: "How is this different from Artist’s Alley?"
-    a: "TouhouFest's doujin market is explicitly aimed at allowing hobbyists to exhibit and sell their creative works in a more condensed fashion by focusing on a specific set of goods instead of the much wider variety of products you’d find at
-      an Artist Alley table. This allows a more beginner friendly approach to creatives looking into selling their works without having to put as many resources into establishing a brand identity. The expectations and rules are set so that anyone
-      can create and participate, even without an existing portfolio or meeting a perceived skill requirement."
+    a: "TouhouFest's Doujin Market is explicitly aimed at allowing hobbyists to exhibit and sell their creative works in a more condensed fashion by focusing on a specific genre of goods instead of the much wider variety of products you’d find at an Artist Alley table. This allows a much more beginner friendly approach to creatives looking into selling their works or looking for less commitment into selling their works full time. Our guidelines are set in a way to allow a much more easier entry into selling self-made works, even without an existing portfolio or skill level."
   - q: "Are works from other IPs allowed?"
-    a: "Unlike the Artist Alley and Vendor Booths, the Doujin Market requires 100% of all works sold to prominently feature Touhou. Crossover works, such as a Touhou x Umamusume doujinshi, are fine!"
-  - q: "How long are we allowed to table for?"
-    a: "Unlike the Artist Alley and Vendor Booths, the Doujin Market runs on separate shifts: Saturday and Sunday). Circles will be given time to table only during one of these shifts."
-  - q: "Any other differences?"
-    a: "CASH IS PREFERRED! Many doujin circles are simply hobbyists and may not have a reliable way to make card-based transactions. You can get by with digital
-      money-transfer apps, but cash is quick, easy, and universal!"
-  - q: "Can I do both doujin market and Artist Alley?"
-    a: "Currently, we're only allowing artists and circles table at only one or the other. You may apply for both, but choose only one."
-  - q: "What is a “circle”?"
-    a: "A circle is the imprint under which doujin goods are produced. It can be a single person, or group of people working together to produce art under one name."
-  - q: "Isn’t doujinshi just pornography?"
-    a: "Not at all! Japanese doujinshi has a wide range of content. TouhouFest allows R18 material, but this is not an exclusively R18 event. Doujin works for all ages are equally welcome."
-  - q: "Will there be separate spaces for R18 and All Ages works?"
-    a: "Due to currentl limitations on space, we currently cannot offer separate spaces. Though we might separate them based on time."
-  - q: "I want to make a book but my art sucks…"
-    a: "Artists of all skill levels are encouraged to apply! Doujin is about sharing your passion, whatever form that comes in. From professionally printed, perfect-bound graphic
-      novels by industry veterans to the cheapest hand-stapled copybon by first-time artists, all are welcome!"
+    a: "Unlike the Artist Alley and Vendor Booths, our Doujin Market requires everything sold to prominently feature Touhou Project fanworks. However, Doujin Market creators are welcome to  produce crossover based fanworks with other IPa so long as Touhou Project remains as the main focus."
+  - q: "Which days will creators be permitted to sell?"
+    a: "The Doujin Market will run on both Saturday and Sunday with a different selection of participating circles on each day. This means that all participants will be selling for one of two days."
+  - q: "Can I participate in the Doujin Market and Artist Alley?"
+    a: "Currently, we are only allowing creatives to table with either our Doujin Market or Artist Alley. Please choose which option is best suited for the scope of what you are looking to distribute."
+  - q: "Aren’t doujinn-made works just NSFW material?"
+    a: "Not always! Doujin-made works covers a wide range of content that can be enjoyed by all ages. However, some of those works may classify under NSFW. TouhouFest allows creators to sell NSFW material in our Doujin Market while following our event policies, but NSFW based material will not be the sole focus of our Doujin Market."
+  - q: Will there be separate spaces for NSFW and All Ages works?
+    a: Due to current limitations, we cannot offer separate spaces between 18+ artists and SFW artists , though if we see any form of increase in 18+ participation, we may need to separate them.
