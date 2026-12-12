@@ -21,14 +21,15 @@
 .tf-card-body {
   flex: 1 1 auto;
 }
-
 // Shared Line-Divider Accordion (FAQ & Staff Applications)
 :is(.tf-faq-container, .tf-staff-accordion-list) .tf-accordion-content {
   transition: background-color 300ms ease-out, color 300ms ease-out;
 }
 :is(.tf-faq-container, .tf-staff-accordion-list) {
-  @include flex-column;
   margin: 77px auto 0;
+}
+:is(.tf-faq-container, .tf-staff-accordion-list, .tf-doujin-faq) {
+  @include flex-column;
   gap: 32px;
   .tf-accordion {
     border: none;
