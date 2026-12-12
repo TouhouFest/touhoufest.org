@@ -125,3 +125,11 @@ At the top of that form, there will be a link to submit a Doujin Market applicat
 
 ## Resources
 
+ * [How to make a doujinshi][how-to-make-a-doujinshi]
+ * [A Circle Participant's Beginner Doujinshi Event Preparation Guide][circle-prep]
+ * [Comiket's Ideals and Vision Page][comiket]
+
+[how-to-make-a-doujinshi]: https://docs.google.com/document/d/1ccKs1TVf33dc3zbbMkh99bmtRrkJjftq79hO54rdkSg/edit?tab=t.0#heading=h.b3fmw2m21153
+[circle-prep]: https://docs.google.com/document/d/1ahf4KSW9SjuW_SpieqvSh4DRLYJW6MG_StMhJR9h8a0/edit?tab=t.0#heading=h.oskm2rti4i5c
+[comiket]: https://www.comiket.co.jp/info-c/IdealsAndVision.html
+
