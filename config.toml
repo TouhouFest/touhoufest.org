@@ -31,6 +31,7 @@ organizer_url = "https://amp-organization.com/"
 
 [extra.deadlines]
 exhibitor_applications = "2027-03-26"
+doujin_market_applications = "2027-03-12"
 badge_refund = "2027-05-31"
 cosplay_audio = "2027-06-01"
 cosplay_audio_revision = "2027-06-06"

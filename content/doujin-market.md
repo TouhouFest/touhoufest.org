@@ -55,7 +55,7 @@ labor of love, either for their favorite series or for their own creative expres
 Starting in 2027, TouhouFest will be providing a space for a Japanese-style doujin market, explicitly aimed at a hobbyist
 creator space and the intent to nurture a doujin culture of our own.
 
-**Applications will remain open from now until {{ <deadline_date key="exhibitor_applications" /> }}**. 
+**Applications will remain open from now until {{ <deadline_date key="doujin_market_applications" /> }}**. 
 
 ## Rules
 
@@ -114,6 +114,14 @@ In hobbies and creative contexts such as doujin, “akaji” refers to the under
 only acceptable but expected that such passion projects will result in a financial loss. In English, we call that “for the love of the game”. 
 
 ## How to Apply
+Applicants must purchase a attendee badge first before applying. The confirmation email will include a link to change your
+attendee info.
+
+![Attendee Confrimation Email](/img/doujin_attendee_confirmation_email.png)
+
+At the top of that form, there will be a link to submit a Doujin Market application. Please fill out the form.
+
+![Doujin Market Registration Box](/img/doujin_market_reg.png)
 
 ## Resources
 
