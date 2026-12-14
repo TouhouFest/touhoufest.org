@@ -18,7 +18,7 @@ jobs:
           submodules: recursive
 
       - name: Install Zola
-        uses: taiki-e/install-action@v2.90.13
+        uses: taiki-e/install-action@v2.90.19
         with:
           tool: zola@0.23.6
 
