@@ -46,7 +46,7 @@
 <meta name="twitter:image"
       content="{{ <img_url path={og_img_path} format="webp" quality={85} /> }}">
 {% if page is defined and page.date %}
-  <meta content="{{ page.date | date(format='%+') }}"
+  <meta content="{{ page.date | date(format='%Y-%m-%d') }}"
         property="article:published_time">
   <meta content="{{ get_url(path='/about/event/') }}"
         property="article:author">
